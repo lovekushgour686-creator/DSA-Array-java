@@ -93,6 +93,7 @@ Welcome to the **Java Array Operations** repository! This repository contains a 
 | `arrayEasy30.java` | Index-Matched Element Rearranger | Accepts an integer array `arr[]`, swaps non-negative elements toward their target index positions (`arr[arr[i]]`), replaces any index `j` where `arr[j] != j` with `-1`, and prints the rearranged array[cite: 14]. |
 | `arrayEasy31.java` | Book Allocation Minimum Pages Solver | Accepts book page counts `arr[]` and student count `k`, validates `arr.length >= k` (returning `-1` otherwise), and applies binary search across `[max(arr), sum(arr)]` using greedy contiguous page assignment to minimize the maximum pages allocated to any student[cite: 14]. |
 | `arrayEasy33.java` | First Array Elements Missing from Second Array Finder[cite: 14] | Reads two integer arrays `a[]` and `b[]`, scans `b[]` for each element `a[start]` using a `while` loop and boolean match flag `c`, appends unmatched elements in order of appearance to `List33`, and prints the resulting list[cite: 14]. |
+| `arrayEasy34.java` | HashMap-Optimized First Array Missing Elements Finder | Reads two integer arrays `a[]` and `b[]`, inserts elements of `b[]` into a `HashMap` for constant-time lookup, and iterates through `a[]` to print elements absent from `map` in order of appearance[cite: 15]. |
 v
 ---
 
