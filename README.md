@@ -96,6 +96,7 @@ Welcome to the **Java Array Operations** repository! This repository contains a 
 | `arrayEasy34.java` | HashMap-Optimized First Array Missing Elements Finder | Reads two integer arrays `a[]` and `b[]`, inserts elements of `b[]` into a `HashMap` for constant-time lookup, and iterates through `a[]` to print elements absent from `map` in order of appearance[cite: 15]. |
 | `arrayEasy36.java` | Third Largest Element Finder[cite: 15] | Accepts an integer array `arr[]`, returns `-1` when `arr.length < 3`, sorts elements via `Arrays.sort(arr)`, steps backward from the end using counter `j` to locate the third largest value, and prints the result[cite: 15]. |
 | `arrayEasy37.java` | Merged Sorted Arrays Median Calculator[cite: 15] | Reads two integer arrays `a[]` and `b[]`, merges them into `mrg[]` and sorts via `Arrays.sort(mrg)`, checks odd/even length using bitwise parity (`(mrg.length & 1) != 0`), and outputs either the middle value or average of the two middle elements[cite: 15]. |
+| `arrayEasy38.java` | Multiplicity-Aware Sorted Intersection Finder | Reads two integer arrays `a[]` and `b[]`, loads `b[]` into `List38`, matches elements from `a[]` while removing consumed entries via `List38.remove(j)` to respect common frequencies, and sorts/prints the resulting matches in `List038`[cite: 15]. |
 v
 ---
 
