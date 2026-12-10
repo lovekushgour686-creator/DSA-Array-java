@@ -99,6 +99,8 @@ Welcome to the **Java Array Operations** repository! This repository contains a 
 | `arrayEasy38.java` | Multiplicity-Aware Sorted Intersection Finder | Reads two integer arrays `a[]` and `b[]`, loads `b[]` into `List38`, matches elements from `a[]` while removing consumed entries via `List38.remove(j)` to respect common frequencies, and sorts/prints the resulting matches in `List038`[cite: 15]. |
 | `arrayEasy39.java` | Two-Pointer Sorted Intersection Finder | Reads two integer arrays `a[]` and `b[]`, sorts both arrays via `Arrays.sort()`, uses two pointers (`i` and `j`) to advance through matching and smaller elements while collecting common elements (including duplicates) into `List38`, and prints the result[cite: 15]. |
 | `arrayEasy40.java` | Array Inversion Counter | Accepts an integer array `arr[]`, uses two indices `f` and `l` inside a `while` loop to check all pairs with `f < l` and `arr[f] > arr[l]`, increments `count` for each inversion, and prints the total inversion count[cite: 15]. |
+| `arrayEasy40.java` | Array Inversion Counter | Accepts an integer array `arr[]`, uses two indices `f` and `l` inside a `while` loop to check all pairs with `f < l` and `arr[f] > arr[l]`, increments `count` for each inversion, and prints the total inversion count. |
+| `arrayEasy41.java` | Pair with Given Absolute Difference Checker | Accepts an integer array `arr[]` and target difference `x`, uses two pointers (`fp` and `sp`) inside a `while` loop to check distinct index pairs (`fp != sp`) where `Math.abs(arr[fp] - arr[sp]) == x`, sets `found = true` and breaks early on match, and prints `"True"` or `"False"`[cite: 15]. |
 v
 ---
 
