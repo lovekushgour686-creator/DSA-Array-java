@@ -101,6 +101,7 @@ Welcome to the **Java Array Operations** repository! This repository contains a 
 | `arrayEasy40.java` | Array Inversion Counter | Accepts an integer array `arr[]`, uses two indices `f` and `l` inside a `while` loop to check all pairs with `f < l` and `arr[f] > arr[l]`, increments `count` for each inversion, and prints the total inversion count[cite: 15]. |
 | `arrayEasy40.java` | Array Inversion Counter | Accepts an integer array `arr[]`, uses two indices `f` and `l` inside a `while` loop to check all pairs with `f < l` and `arr[f] > arr[l]`, increments `count` for each inversion, and prints the total inversion count. |
 | `arrayEasy41.java` | Pair with Given Absolute Difference Checker | Accepts an integer array `arr[]` and target difference `x`, uses two pointers (`fp` and `sp`) inside a `while` loop to check distinct index pairs (`fp != sp`) where `Math.abs(arr[fp] - arr[sp]) == x`, sets `found = true` and breaks early on match, and prints `"True"` or `"False"`[cite: 15]. |
+| `arrayEasy42.java` | Next Greater Element Finder | Accepts an integer array `arr[]` and uses pointers `l` and `r` inside a `while` loop to scan rightward elements for the nearest value greater than `arr[l]`, recording matches or `-1` into `list53` and printing the result[cite: 15]. |
 v
 ---
 
